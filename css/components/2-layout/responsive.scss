@@ -1,0 +1,312 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  h1,
+  h2,
+  h3 {
+    font-size: 45px;
+    line-height: 122%;
+  }
+  @include footer-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .main {
+    padding-top: 126px;
+  }
+  h1,
+  h2,
+  h3 {
+    font-size: 40px;
+  }
+  h4 {
+  }
+  p {
+    &.big {
+      font-size: 20px;
+      line-height: 160%;
+    }
+  }
+  body {
+    font-size: 16px;
+    line-height: 28px;
+  }
+  @include header-xxxlg-xxxxlg;
+  @include hero-xxxlg-xxxxlg;
+  @include welcome-xxxlg-xxxxlg;
+  @include practice-xxxlg-xxxxlg;
+  @include areas-xxxlg-xxxxlg;
+  @include faq-xxxlg-xxxxlg;
+  @include info-xxxlg-xxxxlg;
+
+  @include intro-xxxlg-xxxxlg;
+  @include support-xxxlg-xxxxlg;
+  @include concept-xxxlg-xxxxlg;
+
+  @include team-xxxlg-xxxxlg;
+  @include impression-xxxlg-xxxxlg;
+  @include imprint-xxxlg-xxxxlg;
+  @include contact-xxxlg-xxxxlg;
+
+}
+// 1250px
+@include xlg-xxlg-extra {
+  h1,
+  h2,
+  h3 {
+    font-size: 36px;
+  }
+  // @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .main {
+    padding-top: 94px;
+  }
+  h1,
+  h2,
+  h3 {
+    font-size: 33px;
+  }
+  h4 {
+    font-size: 25px;
+    line-height: 30px;
+  }
+  h5 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  p {
+    &.sm {
+      font-size: 14px;
+      line-height: 22px;
+    }
+    &.big {
+      font-size: 18px;
+      line-height: 30px;
+    }
+  }
+  body {
+    font-size: 15px;
+    line-height: 28px;
+  }
+  .button {
+    font-size: 14px;
+    line-height: 18px;
+    &.uniq {
+      font-size: 14px;
+      line-height: 18px;
+      padding: 7px 14px;
+    }
+    &.primary {
+      span {
+        margin-right: 10px;
+      }
+    }
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include welcome-xlg-xxlg;
+  @include info-xlg-xxlg;
+  @include practice-xlg-xxlg;
+  @include areas-xlg-xxlg;
+  @include faq-xlg-xxlg;
+  @include contact-xlg-xxlg;
+  @include footer-xlg-xxlg;
+
+  @include intro-xlg-xxlg;
+  @include support-xlg-xxlg;
+  @include method-xlg-xxlg;
+  @include concept-xlg-xxlg;
+
+  @include team-xlg-xxlg;
+  @include impression-xlg-xxlg;
+  @include imprint-xlg-xxlg;
+
+}
+// 1010px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .auto__container {
+    padding: 0 40px;
+  }
+  h1,
+  h2,
+  h3 {
+    font-size: 30px;
+  }
+  @include info-lg-xlg;
+}
+// 930px
+@include md-lg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  .main {
+    padding-top: 83.08px;
+  }
+  .overlay {
+    display: none;
+  }
+  @include header-md-lg;
+  @include nav-md-lg;
+  @include hero-md-lg;
+  @include info-md-lg;
+  @include welcome-md-lg;
+  @include practice-md-lg;
+  @include areas-md-lg;
+  @include faq-md-lg;
+  @include footer-md-lg;
+
+  @include intro-md-lg;
+  @include support-md-lg;
+  @include method-md-lg;
+  @include concept-md-lg;
+
+  @include team-md-lg;
+  @include impression-md-lg;
+  @include imprint-md-lg;
+  @include contact-md-lg;
+
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 26px;
+  }
+  h1,
+  h2,
+  h3 {
+    font-size: 26px;
+  }
+  .modall {
+    .appoint {
+      padding: 60px 40px;
+    }
+  }
+  @include nav-sm-md;
+  @include hero-sm-md;
+  @include info-sm-md;
+  @include practice-sm-md;
+  @include areas-sm-md;
+
+  @include intro-sm-md;
+  @include method-sm-md;
+  @include concept-sm-md;
+
+  @include team-sm-md;
+  @include impression-sm-md;
+  @include imprint-sm-md;
+
+}
+// 650px
+@include sm-md-extra {
+  .modall {
+    .appoint {
+      &__row {
+        flex-direction: column;
+      }
+      &__content {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 28px;
+      }
+      &Image {
+        width: 100%;
+        max-width: unset;
+        border-radius: 5px;
+        &__inner {
+          padding-bottom: 114%;
+        }
+      }
+    }
+  }
+  @include info-sm-md-extra;
+  @include welcome-sm-md-extra;
+  @include footer-sm-md-extra;
+
+  @include contact-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1,
+  h2,
+  h3 {
+    font-size: 22px;
+    br {
+      display: none;
+    }
+  }
+  h4 {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  p {
+    &.big {
+      font-size: 16px;
+      line-height: 28px;
+    }
+  }
+  .modall {
+    padding: 20px;
+    &__inner {
+      &-close {
+        width: 18px;
+        height: 18px;
+      }
+    }
+    .schedule {
+      padding: 50px 30px 30px 30px;
+      &__title {
+        margin-bottom: 40px;
+      }
+      &__item {
+        margin-bottom: 24px;
+      }
+    }
+    .appoint {
+      padding: 50px 30px 30px 30px;
+      &__title {
+        margin-bottom: 30px;
+      }
+      &__contact {
+        a {
+          font-size: 172%;
+        }
+      }
+    }
+  }
+  .main {
+    padding-top: 66.94px;
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include welcome-xsm-sm;
+  @include practice-xsm-sm;
+  @include areas-xsm-sm;
+  @include faq-xsm-sm;
+  @include info-xsm-sm;
+  @include footer-xsm-sm;
+
+  @include intro-xsm-sm;
+  @include support-xsm-sm;
+  @include method-xsm-sm;
+  @include concept-xsm-sm;
+
+  @include team-xsm-sm;
+  @include impression-xsm-sm;
+  @include imprint-xsm-sm;
+  @include contact-xsm-sm;
+
+}
+// 440px
+@include xxsm-xsm {
+  // @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  @include impression-xxxsm-xxsm;
+}

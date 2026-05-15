@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./images/logo.ico" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Schulter</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="index.html" class="header__inner-logo">
+            <img src="./images/logo.svg" alt="" />
+          </a>
+          <nav class="nav" id="menu">
+            <div class="nav__inner">
+              <ul class="nav__inner-links">
+                <li>
+                  <a href="index.html" class="nav__inner-link">
+                    Startseite
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrowLeft"></use>
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="index.html" class="nav__inner-link">
+                    Praxis
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrowLeft"></use>
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+                <li class="drop">
+                  <div class="nav__inner-link faqBtn" data-faq="#faq-1">
+                    Fachbereiche
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrowLeft"></use>
+                      </svg>
+                    </span>
+                  </div>
+                  <div class="dropMenu big faqEvent" id="faq-1">
+                    <a href="#"> Orthopädie und </a>
+                    <a href="#"> Unfallchirurgie </a>
+                    <a href="#"> Wirbelsäulentherapie </a>
+                    <a href="#"> Akupunktur </a>
+                    <a href="#"> Chirotherapie </a>
+                    <a href="#"> Ambulante Operationen </a>
+                  </div>
+                </li>
+                <li class="drop">
+                  <div class="nav__inner-link faqBtn current" data-faq="#faq-2">
+                    Körperbereiche
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrowLeft"></use>
+                      </svg>
+                    </span>
+                  </div>
+                  <div class="dropMenu faqEvent" id="faq-2">
+                    <a href="shoulder.html" class="active"> Schulter </a>
+                    <a href="#"> Ellenbogen </a>
+                    <a href="#"> Hand & Handgelenk </a>
+                    <a href="#"> Wirbelsäule </a>
+                    <a href="#"> Hüfte & ISG </a>
+                    <a href="#"> Knie </a>
+                    <a href="#"> Sprunggelenk & Fuß </a>
+                    <a href="#"> Operationen </a>
+                  </div>
+                </li>
+                <li class="drop last">
+                  <div class="nav__inner-link faqBtn" data-faq="#faq-3">
+                    iGeL
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrowLeft"></use>
+                      </svg>
+                    </span>
+                  </div>
+                  <div class="dropMenu faqEvent" id="faq-3">
+                    <a href="#"> Knochendichtemessung </a>
+                    <a href="#"> Intraartikuläre Hyaluron-Spritzen </a>
+                    <a href="#"> Stoßwellentherapie </a>
+                    <a href="#"> Magnetfeldtherapie </a>
+                    <a href="#"> Kinesio-Taping </a>
+                  </div>
+                </li>
+                <li>
+                  <a href="contact.html" class="nav__inner-link">
+                    Kontakt
+                    <span>
+                      <svg>
+                        <use xlink:href="#arrowLeft"></use>
+                      </svg>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+              <div class="nav__inner-social">
+                <a href="tel:04931 / 33 55" class="navItem">
+                  <div class="navItem__icon">
+                    <svg>
+                      <use xlink:href="#phoneIcon"></use>
+                    </svg>
+                  </div>
+                  <p>04931 / 33 55</p>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </a>
+                <a href="#" class="navItem">
+                  <div class="navItem__icon">
+                    <svg>
+                      <use xlink:href="#calendarIcon"></use>
+                    </svg>
+                  </div>
+                  <p>Online Terminvereinbarung</p>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </a>
+                <button
+                  type="button"
+                  class="navItem modallBtn"
+                  data-tab="#modal-2"
+                >
+                  <div class="navItem__icon">
+                    <svg>
+                      <use xlink:href="#clockIcon"></use>
+                    </svg>
+                  </div>
+                  <p>Sprechzeiten</p>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </button>
+                <a
+                  href="https://maps.app.goo.gl/shBx28Gd97ayTugC9"
+                  class="navItem"
+                >
+                  <div class="navItem__icon sm">
+                    <svg>
+                      <use xlink:href="#locationIcon"></use>
+                    </svg>
+                  </div>
+                  <p>Juister Straße 10</p>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </a>
+                <a href="#" class="navItem">
+                  <div class="navItem__icon">
+                    <svg>
+                      <use xlink:href="#infoIcon"></use>
+                    </svg>
+                  </div>
+                  <p>Patienteninformation</p>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </a>
+                <a href="#" class="navItem">
+                  <div class="navItem__icon sm">
+                    <svg>
+                      <use xlink:href="#fileIcon"></use>
+                    </svg>
+                  </div>
+                  <p>Digitaler Anamnesebogen</p>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+              <div class="nav__inner-info">
+                <p>
+                  <b> Praxis für Orthopädie Salum </b> <br />
+                  (im MediCenter Norden) <br />
+                  Juister Straße 10 <br />
+                  26506 Norden
+                  <br />
+                  <br />
+                  <a href="tel:04931 / 3355"> Tel: 04931 / 3355 </a> <br />
+                  <a href="fax:04931 / 15208"> Fax: 04931 / 15208 </a>
+                  <br />
+                  <br />
+                  <a href="mailto:praxis@orthopaedie-norden.de"
+                    >praxis@orthopaedie-norden.de</a
+                  >
+                </p>
+                <div class="nav__inner-buttons">
+                  <a href="#" class="button uniq"> Datenschutz </a>
+                  <a href="imprint.html" class="button uniq"> Impressum </a>
+                </div>
+              </div>
+            </div>
+          </nav>
+          <div class="burger" id="menuBtn">
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="overlay" id="overlay"></div>
+    <!-- header end
+    =========================================== -->
+    <div class="anchor" id="top"></div>
+    <!-- header end
+    =========================================== -->
+    <main class="main">
+      <!-- intro start
+    =========================================== -->
+      <section class="intro">
+        <div class="intro__bg right">
+          <img class="desc" src="./images/intro/1.png" alt="" />
+          <img class="mob" src="./images/intro/1-mob.png" alt="" />
+        </div>
+        <div class="auto__container">
+          <div class="intro__inner">
+            <div class="intro__inner-content">
+              <div class="intro__inner-tag">Schulter</div>
+              <h1>
+                Behandlung von Schulterbeschwerden Diagnostik, Therapie und
+                konservative Verfahren
+              </h1>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- intro end
+    =========================================== -->
+      <!-- support start
+    =========================================== -->
+      <section class="support">
+        <div class="auto__container">
+          <div class="support__inner">
+            <div class="supportTop">
+              <p class="big">
+                Die Schulter ist eines der beweglichsten, aber auch anfälligsten
+                Gelenke des Körpers. Schmerzen entstehen häufig durch
+                Überlastung, Abnutzung oder Verletzungen. In unserer Praxis
+                untersuchen wir Schulterbeschwerden gezielt, um die Ursache
+                präzise zu bestimmen und eine individuell abgestimmte Behandlung
+                einzuleiten.
+              </p>
+            </div>
+            <div class="support__inner-title">
+              <h2>
+                Typische Schultererkrankungen erkennen und gezielt behandeln –
+                individuell, schonend und fachärztlich begleitet
+              </h2>
+            </div>
+            <div class="supportInfo">
+              <div class="supportInfo__title">
+                <h5>Häufige Ursachen und Beschwerden</h5>
+              </div>
+              <div class="supportInfo__text">
+                <p>
+                  Schulterbeschwerden können plötzlich auftreten – etwa nach
+                  einem Sturz, einer ungünstigen Bewegung oder durch Überlastung
+                  im Alltag oder Sport. Häufig sind Verletzungen von Sehnen oder
+                  Schleimbeuteln die Ursache, insbesondere bei einem Riss der
+                  Rotatorenmanschette oder einer akuten Entzündung im
+                  Gelenkbereich.
+                  <br />
+                  <br />
+                  Auch nicht-traumatische Beschwerden kommen häufig vor: Viele
+                  Patientinnen und Patienten klagen über schleichend zunehmende
+                  Schmerzen bei bestimmten Bewegungen, vor allem über dem Kopf
+                  oder beim Liegen auf der Schulter.
+                </p>
+              </div>
+            </div>
+            <div class="supportMain">
+              <div class="supportImage">
+                <div class="supportImage__inner">
+                  <img src="./images/support/1.png" alt="shoulder" />
+                </div>
+              </div>
+              <div class="supportMain__text">
+                <p>
+                  Ein häufiger Auslöser ist das sogenannte Impingement-Syndrom –
+                  eine Enge im Gelenkraum, bei der Sehnen und Weichteile gereizt
+                  oder eingeklemmt werden. Ebenso kann sich eine Kalkschulter
+                  entwickeln, bei der es zu schmerzhaften Ablagerungen in den
+                  Sehnen kommt.
+                  <br />
+                  <br />
+                  Chronische Beschwerden können zudem durch eine beginnende
+                  Arthrose im Schultergelenk entstehen. Diese verursacht
+                  anhaltende Bewegungsschmerzen und kann die Lebensqualität im
+                  Alltag deutlich beeinträchtigen.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- support end
+    =========================================== -->
+      <!-- method start
+    =========================================== -->
+      <section class="method">
+        <div class="auto__container">
+          <div class="method__inner">
+            <div class="method__inner-col">
+              <h5>Diagnostik</h5>
+              <p>
+                <u>Klinische Untersuchung:</u>
+                Prüfung von Beweglichkeit, Kraft und Schmerzpunkten
+                <br />
+                <br />
+                <u>Radiologische Diagnostik:</u>
+                Röntgen zur Beurteilung von Gelenkspalt und Kalkherden
+                <br />
+                <br />
+                <u>Ultraschall:</u>
+                Schonende Darstellung von Sehnen, Muskeln und Schleimbeuteln
+              </p>
+            </div>
+            <div class="method__inner-content">
+              <h5>Untersuchungsmethoden bei Schulterproblemen</h5>
+              <p>
+                Um die genaue Ursache der Beschwerden zu ermitteln, führen wir
+                eine ausführliche klinische Untersuchung durch. Dabei prüfen wir
+                Beweglichkeit, Muskelkraft, Schmerzlokalisation und funktionelle
+                Einschränkungen – so lassen sich erste Hinweise auf die zugrunde
+                liegende Erkrankung oder Verletzung erkennen. Ergänzend kommen
+                bildgebende Verfahren zum Einsatz: Ein Röntgenbild dient zur
+                Beurteilung des Gelenkspalts sowie möglicher Kalkherde oder
+                degenerativer Veränderungen. Eine strahlenfreie
+                Ultraschalluntersuchung (Sonografie) ermöglicht die Darstellung
+                von Sehnen, Muskeln und Schleimbeuteln in Bewegung – besonders
+                hilfreich bei Entzündungen oder Sehnenrissen.
+                <br />
+                <br />
+                In komplexeren Fällen kann eine weiterführende Bildgebung per
+                MRT erforderlich sein. Hierfür arbeiten wir mit spezialisierten
+                radiologischen Partnern zusammen, um eine exakte und sichere
+                Diagnostik zu gewährleisten.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- method end
+  =========================================== -->
+      <!-- concept start
+    =========================================== -->
+      <section class="concept">
+        <div class="auto__container">
+          <div class="concept__inner">
+            <div class="concept__inner-title">
+              <h3>Konservative Therapien und Behandlungskonzepte</h3>
+            </div>
+            <div class="concept__inner-content">
+              <div class="concept__inner-col">
+                <p>
+                  Die Behandlung von Schulterbeschwerden erfolgt in unserer
+                  Praxis in der Regel konservativ – also ohne Operation – und
+                  individuell abgestimmt auf die jeweilige Diagnose. Häufig
+                  kommen gezielte Injektionen mit Kortison oder Lokalanästhetika
+                  zum Einsatz, um Entzündungen zu lindern und Schmerzen effektiv
+                  zu reduzieren. Bei Kalkablagerungen im Bereich der Schulter
+                  (Kalkschulter) hat sich die fokussierte Stoßwellentherapie
+                  bewährt – sie regt die Durchblutung an, fördert die Heilung
+                  und kann zur Auflösung der Kalkherde beitragen.
+                </p>
+              </div>
+              <div class="concept__inner-col">
+                <p>
+                  Zur Unterstützung der Schulterfunktion und Entlastung der
+                  Muskulatur setzen wir ergänzend Kinesiotapes ein. Diese
+                  stabilisieren das Gelenk im Alltag, ohne die Bewegung
+                  einzuschränken. Bei funktionellen Einschränkungen kommt
+                  außerdem die manuelle Therapie zum Einsatz: Durch gezielte
+                  Handgriffe lassen sich Blockaden lösen, die Beweglichkeit
+                  verbessern und muskuläre Spannungen abbauen. Ziel unserer
+                  Behandlung ist es, Schmerzen zu lindern, Beweglichkeit
+                  zurückzugewinnen und operative Eingriffe möglichst zu
+                  vermeiden.
+                </p>
+              </div>
+            </div>
+            <div class="concept__inner-row">
+              <a href="#" class="conceptItem">
+                <div class="conceptItem__image">
+                  <img src="./images/support/1.png" alt="shoulder" />
+                </div>
+                <div class="conceptItem__content">
+                  <p>
+                    <u> Injektionen </u>
+                    (z. B. Kortison, Lokalanästhetikum): Direkte
+                    Entzündungshemmung und Schmerzlinderung im betroffenen
+                    Bereich.
+                  </p>
+                </div>
+              </a>
+              <a href="#" class="conceptItem">
+                <div class="conceptItem__image">
+                  <img src="./images/support/1.png" alt="shoulder" />
+                </div>
+                <div class="conceptItem__content">
+                  <p>
+                    <u> Stoßwellentherapie: </u>
+                    Zielt auf die Auflösung von Kalkablagerungen und regt die
+                    Heilung im Gewebe an.
+                  </p>
+                </div>
+              </a>
+              <a href="#" class="conceptItem">
+                <div class="conceptItem__image">
+                  <img src="./images/support/1.png" alt="shoulder" />
+                </div>
+                <div class="conceptItem__content">
+                  <p>
+                    <u> Taping: </u>
+                    Unterstützt die Schulterfunktion, entlastet Muskeln und
+                    stabilisiert bei Bewegung.
+                  </p>
+                </div>
+              </a>
+              <a href="#" class="conceptItem">
+                <div class="conceptItem__image">
+                  <img src="./images/support/1.png" alt="shoulder" />
+                </div>
+                <div class="conceptItem__content">
+                  <p>
+                    <u> Manuelle Therapie: </u>
+                    Durch gezielte Handgriffe werden Blockaden gelöst, die
+                    Beweglichkeit verbessert und die Schmerzen reduziert.
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- concept end
+  =========================================== -->
+      <!-- faq start
+    =========================================== -->
+      <section class="faq">
+        <div class="auto__container">
+          <div class="faq__inner">
+            <div class="faq__inner-title">
+              <h3>
+                Häufig gestellte Fragen rund um Ihre Behandlung bei
+                <span>Schulterbeschwerden</span> in unserer orthopädischen
+                Praxis in Norden.
+              </h3>
+            </div>
+            <div class="faq__inner-col">
+              <div class="faqItem">
+                <div class="faqItem__head tabBtn" data-tab="#tab-1">
+                  <h5>
+                    1. Warum treten Schulterschmerzen besonders nachts auf?
+                  </h5>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </div>
+                <div class="faqItem__body tabEvent" id="tab-1">
+                  <p>
+                    Ja, wir behandeln auch orthopädische Beschwerden im Kindes-
+                    und Jugendalter – etwa Haltungsschäden, Wachstumsschmerzen
+                    oder Sportverletzungen. In bestimmten Fällen arbeiten wir
+                    eng mit Kinderärzt:innen und Fachkolleg:innen zusammen.
+                  </p>
+                </div>
+              </div>
+              <div class="faqItem">
+                <div class="faqItem__head tabBtn" data-tab="#tab-2">
+                  <h5>
+                    2. Welche Hausmittel können bei Schulterschmerzen helfen?
+                  </h5>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </div>
+                <div class="faqItem__body tabEvent" id="tab-2">
+                  <p>
+                    Ja, wir behandeln auch orthopädische Beschwerden im Kindes-
+                    und Jugendalter – etwa Haltungsschäden, Wachstumsschmerzen
+                    oder Sportverletzungen. In bestimmten Fällen arbeiten wir
+                    eng mit Kinderärzt:innen und Fachkolleg:innen zusammen.
+                  </p>
+                </div>
+              </div>
+              <div class="faqItem">
+                <div class="faqItem__head tabBtn" data-tab="#tab-3">
+                  <h5>3. Wird bei Schulterschmerzen immer geröntgt?</h5>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </div>
+                <div class="faqItem__body tabEvent" id="tab-3">
+                  <p>
+                    Ja, wir behandeln auch orthopädische Beschwerden im Kindes-
+                    und Jugendalter – etwa Haltungsschäden, Wachstumsschmerzen
+                    oder Sportverletzungen. In bestimmten Fällen arbeiten wir
+                    eng mit Kinderärzt:innen und Fachkolleg:innen zusammen.
+                  </p>
+                </div>
+              </div>
+              <div class="faqItem">
+                <div class="faqItem__head tabBtn" data-tab="#tab-4">
+                  <h5>
+                    4. Wie lange dauert die Heilung bei Schulterbeschwerden?
+                  </h5>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </div>
+                <div class="faqItem__body tabEvent" id="tab-4">
+                  <p>
+                    Ja, wir behandeln auch orthopädische Beschwerden im Kindes-
+                    und Jugendalter – etwa Haltungsschäden, Wachstumsschmerzen
+                    oder Sportverletzungen. In bestimmten Fällen arbeiten wir
+                    eng mit Kinderärzt:innen und Fachkolleg:innen zusammen.
+                  </p>
+                </div>
+              </div>
+              <div class="faqItem">
+                <div class="faqItem__head tabBtn" data-tab="#tab-5">
+                  <h5>5. Was kann ich selbst zur Heilung beitragen?</h5>
+                  <span>
+                    <svg>
+                      <use xlink:href="#arrowLeft"></use>
+                    </svg>
+                  </span>
+                </div>
+                <div class="faqItem__body tabEvent" id="tab-5">
+                  <p>
+                    Ja, wir behandeln auch orthopädische Beschwerden im Kindes-
+                    und Jugendalter – etwa Haltungsschäden, Wachstumsschmerzen
+                    oder Sportverletzungen. In bestimmten Fällen arbeiten wir
+                    eng mit Kinderärzt:innen und Fachkolleg:innen zusammen.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="faq__inner-foot">
+              <a href="#top" class="button solid">
+                <span>
+                  <svg>
+                    <use xlink:href="#arrowLeft"></use>
+                  </svg>
+                </span>
+                Nach oben scrollen
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- faq end
+  =========================================== -->
+      <!-- info start
+    =========================================== -->
+      <section class="info">
+        <div class="auto__container">
+          <div class="info__inner">
+            <div class="info__inner-row">
+              <div class="schedule">
+                <div class="schedule__title">
+                  <h4>Sprechzeiten</h4>
+                </div>
+                <div class="schedule__col">
+                  <div class="schedule__item">
+                    <p>Montag</p>
+                    <p>
+                      8.00 - 12.00 <br />
+                      14.00 - 17.00
+                    </p>
+                  </div>
+                  <div class="schedule__item">
+                    <p>Dienstag</p>
+                    <p>
+                      8.00 - 12.00 <br />
+                      15.30 - 17.00
+                    </p>
+                  </div>
+                  <div class="schedule__item">
+                    <p>Mittwoch</p>
+                    <p>8.00 - 12.00</p>
+                  </div>
+                  <div class="schedule__item">
+                    <p>Donnerstag</p>
+                    <p>
+                      8.00 - 12.00 <br />
+                      14.00 - 16.00
+                    </p>
+                  </div>
+                  <div class="schedule__item">
+                    <p>Freitag</p>
+                    <p>8.00 - 11.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="appoint">
+                <div class="appoint__title">
+                  <h4>Kontakt & Terminvereinbarungen</h4>
+                </div>
+                <div class="appoint__row">
+                  <div class="appoint__content">
+                    <div class="appoint__address">
+                      <p>
+                        <b> Orthopädie Salum </b> <br />
+                        <span> (im MediCenter Norden) </span> <br />
+                        Juister Straße 10 26506 Norden <br />
+                        <a href="mailto:praxis@orthopaedie-norden.de">
+                          praxis@orthopaedie-norden.de
+                        </a>
+                      </p>
+                    </div>
+                    <div class="appoint__contact">
+                      <p>
+                        <a href="tel:04931 / 33 55"> 04931 / 33 55</a>
+                        Sie erreichen uns telefonisch unter den angegebenen
+                        Sprechzeiten.
+                      </p>
+                    </div>
+                    <a href="#" class="button primary">
+                      <span>
+                        <svg>
+                          <use xlink:href="#calendarIcon"></use>
+                        </svg>
+                      </span>
+                      Online Terminvereinbarung
+                    </a>
+                  </div>
+                  <div class="appointImage">
+                    <div class="appointImage__inner">
+                      <img src="./images/contact/appointment.png" alt="" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="vcard">
+              <div class="vcard__image">
+                <img src="./images/contact/vcard.png" alt="" />
+              </div>
+              <div class="vcard__content">
+                <h3>
+                  VCARD Scannen <br />
+                  und Kontaktdaten auf dem Smartphone speichern.
+                </h3>
+                <p>
+                  Öffnen Sie einfach die Kamera-App auf Ihrem Smartphone und
+                  halten Sie sie über den QR-Code. Es erscheint automatisch ein
+                  Hinweis oder Link – diesen tippen Sie an, fertig. So können
+                  Sie bequem unsere Kontaktdaten speichern – ganz ohne manuelles
+                  Eintippen.
+                </p>
+              </div>
+            </div>
+            <div class="info__inner-foot">
+              <a href="#top" class="button solid">
+                <span>
+                  <svg>
+                    <use xlink:href="#arrowLeft"></use>
+                  </svg>
+                </span>
+                Nach oben scrollen
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- info end
+  =========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footerTop">
+              <a href="index.html" class="footerTop__logo">
+                <img src="./images/logo-light.svg" alt="" />
+              </a>
+              <div class="footerTop__links">
+                <a href="#" class="button uniq"> Datenschutz </a>
+                <a href="imprint.html" class="button uniq"> Impressum </a>
+              </div>
+            </div>
+            <div class="footer__inner-row">
+              <div class="footerMain">
+                <div class="footerMain__info">
+                  <p>
+                    <b> Praxis für Orthopädie Salum </b> <br />
+                    (im MediCenter Norden) <br />
+                    Juister Straße 10 <br />
+                    26506 Norden
+                    <br />
+                    <br />
+                    <a href="tel:04931 / 3355"> Tel: 04931 / 3355 </a> <br />
+                    <a href="fax:04931 / 15208"> Fax: 04931 / 15208 </a>
+                    <br />
+                    <br />
+                    <a href="mailto:praxis@orthopaedie-norden.de"
+                      >praxis@orthopaedie-norden.de</a
+                    >
+                  </p>
+                </div>
+                <div class="footerMain__links">
+                  <a href="#" class="button uniq"> Startseite </a>
+                  <a href="#" class="button uniq"> Praxis & Team </a>
+                  <a href="#" class="button uniq"> Kontakt </a>
+                </div>
+              </div>
+              <div class="footerLinks">
+                <div class="footerLinks__col">
+                  <div class="footerItem">
+                    <div class="footerItem__title">
+                      <h6>Fachbereiche</h6>
+                    </div>
+                    <div class="footerItem__list">
+                      <a href="#" class="button uniq">Orthopädie</a>
+                      <a href="#" class="button uniq">Unfallchirurgie</a>
+                      <a href="#" class="button uniq">Wirbelsäulentherapie</a>
+                      <a href="#" class="button uniq">Akupunktur</a>
+                      <a href="#" class="button uniq">Chirotherapie</a>
+                    </div>
+                  </div>
+                  <div class="footerItem">
+                    <div class="footerItem__title">
+                      <h6>iGel Leistungen</h6>
+                    </div>
+                    <div class="footerItem__list">
+                      <a href="#" class="button uniq">Knochendichtemessung</a>
+                      <a href="#" class="button uniq"
+                        >Intraartikuläre Hyaluron-Spritzen</a
+                      >
+                      <a href="#" class="button uniq">Stoßwellentherapie</a>
+                      <a href="#" class="button uniq">Magnetfeldtherapie</a>
+                      <a href="#" class="button uniq">Kinesio-Taping</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="footerLinks__col">
+                  <div class="footerItem">
+                    <div class="footerItem__title">
+                      <h6>Körperbereiche</h6>
+                    </div>
+                    <div class="footerItem__list">
+                      <a href="shoulder.html" class="button uniq">Schulter</a>
+                      <a href="#" class="button uniq">Ellenbogen</a>
+                      <a href="#" class="button uniq">Knie</a>
+                      <a href="#" class="button uniq">Hand & Handgelenk</a>
+                      <a href="#" class="button uniq">Wirbelsäule</a>
+                      <a href="#" class="button uniq">Hüfte & ISG</a>
+                      <a href="#" class="button uniq">Sprunggelenk & Fuß</a>
+                      <a href="#" class="button uniq">Operationen</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- footer end
+    =========================================== -->
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <svg style="display: none">
+      <symbol id="arrowLeft" viewBox="0 0 25.542 18.563">
+        <path
+          id="Path_3430"
+          data-name="Path 3430"
+          d="M4.02,8.153H24.708a3.341,3.341,0,0,1,.35.194,1.169,1.169,0,0,1,0,1.9,3.329,3.329,0,0,1-.35.194H4.02L10.054,16.5a1.178,1.178,0,0,1-1.494,1.82L.3,10.057A1.132,1.132,0,0,1,.322,8.506L8.645.192a1.187,1.187,0,0,1,1.384,1.927Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="arrowLong" viewBox="0 0 22.807 11.055">
+        <path
+          id="Path_2309"
+          data-name="Path 2309"
+          d="M22.807,5.349v.356a1.49,1.49,0,0,1-.244.446,35.869,35.869,0,0,1-2.852,2.8,26.721,26.721,0,0,1-1.891,1.9.9.9,0,0,1-1.346-1.123l3.26-3.309h-19c-.4,0-.745-.535-.738-.913.007-.36.36-.869.738-.869h19l-3.26-3.309A.9.9,0,0,1,17.82.2c.576.44,1.295,1.312,1.846,1.851a36.361,36.361,0,0,1,2.9,2.849,1.49,1.49,0,0,1,.244.446"
+          transform="translate(0 0)"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="calendarIcon" viewBox="0 0 20.411 21.639">
+        <path
+          id="Path_1038"
+          data-name="Path 1038"
+          d="M5.307,1.633c0-.287,0-.541,0-.795A.816.816,0,1,1,6.938.832c.005.254,0,.508,0,.782h6.533c0-.25,0-.5,0-.754a.817.817,0,1,1,1.632,0c0,.245,0,.491,0,.771.36,0,.705,0,1.05,0a4.026,4.026,0,0,1,3,1.309,4.152,4.152,0,0,1,1.1,2.728,103.325,103.325,0,0,1,.049,10.48,13.739,13.739,0,0,1-.2,2.153,4.018,4.018,0,0,1-3.714,3.141c-3.159.2-6.321.249-9.484.135-1.129-.04-2.266-.06-3.382-.211A4.023,4.023,0,0,1,.2,17.679,99.274,99.274,0,0,1,.111,6.741a11.63,11.63,0,0,1,.2-2.024A4.024,4.024,0,0,1,4.2,1.634c.356,0,.712,0,1.1,0M1.7,8.179a.963.963,0,0,0-.016.109,92.615,92.615,0,0,0,.151,9.356A2.415,2.415,0,0,0,4.007,19.8c.771.056,1.545.084,2.318.119a91.143,91.143,0,0,0,9.992-.111,2.411,2.411,0,0,0,2.265-2.255c.206-3.082.241-6.167.143-9.254a.788.788,0,0,0-.022-.119ZM18.65,6.52c-.023-.387-.029-.745-.067-1.1a2.341,2.341,0,0,0-1.813-2.063,12.288,12.288,0,0,0-1.664-.128c0,.314,0,.567,0,.82a.817.817,0,1,1-1.632,0c0-.253,0-.506,0-.766H6.939c0,.26,0,.506,0,.751a.817.817,0,1,1-1.632.008c0-.252,0-.5,0-.752a9.131,9.131,0,0,0-1.375.01C2.349,3.548,1.613,4.818,1.809,6.52Z"
+          transform="translate(0 0)"
+          fill="currentColor"
+        />
+        <path
+          id="Path_1039"
+          data-name="Path 1039"
+          d="M11.43,20.684a1.224,1.224,0,1,1-1.213-1.222,1.227,1.227,0,0,1,1.213,1.222"
+          transform="translate(-4.083 -8.846)"
+          fill="currentColor"
+        />
+        <path
+          id="Path_1040"
+          data-name="Path 1040"
+          d="M17.7,21.91a1.224,1.224,0,1,1,1.217-1.218A1.228,1.228,0,0,1,17.7,21.91"
+          transform="translate(-7.485 -8.846)"
+          fill="currentColor"
+        />
+        <path
+          id="Path_1041"
+          data-name="Path 1041"
+          d="M26.4,20.691a1.224,1.224,0,1,1-1.206-1.229A1.228,1.228,0,0,1,26.4,20.691"
+          transform="translate(-10.887 -8.846)"
+          fill="currentColor"
+        />
+        <path
+          id="Path_1042"
+          data-name="Path 1042"
+          d="M10.2,29.4a1.224,1.224,0,1,1,1.232-1.2A1.228,1.228,0,0,1,10.2,29.4"
+          transform="translate(-4.083 -12.249)"
+          fill="currentColor"
+        />
+        <path
+          id="Path_1043"
+          data-name="Path 1043"
+          d="M17.692,29.4a1.224,1.224,0,1,1,1.223-1.213A1.228,1.228,0,0,1,17.692,29.4"
+          transform="translate(-7.485 -12.249)"
+          fill="currentColor"
+        />
+        <path
+          id="Path_1044"
+          data-name="Path 1044"
+          d="M26.4,28.164a1.224,1.224,0,1,1-1.217-1.217A1.228,1.228,0,0,1,26.4,28.164"
+          transform="translate(-10.887 -12.249)"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="clockIcon" viewBox="0 0 22.635 22.641">
+        <path
+          id="Path_1045"
+          data-name="Path 1045"
+          d="M10.654,0H11.98a1.216,1.216,0,0,0,.171.036,10.772,10.772,0,0,1,4.938,1.558,11.172,11.172,0,0,1,5.37,7.777c.079.424.118.856.176,1.284v1.326c-.014.078-.029.156-.041.235-.071.487-.111.981-.216,1.461a11,11,0,0,1-4.2,6.623A10.979,10.979,0,0,1,8.94,22.374,10.927,10.927,0,0,1,2.348,18.2a11.008,11.008,0,0,1-2.29-8.016A10.935,10.935,0,0,1,2.82,3.859,11.113,11.113,0,0,1,9.367.176C9.793.1,10.224.058,10.654,0m.669,1.758a9.561,9.561,0,1,0,9.555,9.561,9.567,9.567,0,0,0-9.555-9.561"
+          transform="translate(0)"
+          fill="currentColor"
+        />
+        <path
+          id="Path_1046"
+          data-name="Path 1046"
+          d="M190.208,98.042c0,.759,0,1.518,0,2.277a.357.357,0,0,0,.16.329q1.464,1.086,2.917,2.186a.88.88,0,0,1,.378,1.038.868.868,0,0,1-1.262.474,3.46,3.46,0,0,1-.324-.229c-1.061-.795-2.119-1.594-3.183-2.384a1.013,1.013,0,0,1-.444-.864c0-1.695,0-3.389,0-5.084a.882.882,0,1,1,1.758-.019c0,.759,0,1.518,0,2.277"
+          transform="translate(-178.012 -89.573)"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="locationIcon" viewBox="0 0 13 17.954">
+        <path
+          id="Path_1031"
+          data-name="Path 1031"
+          d="M6.362,17.955a3.468,3.468,0,0,1-.448-.375A36.537,36.537,0,0,1,1.89,12,15.989,15.989,0,0,1,.276,8.344a6.328,6.328,0,0,1,.835-5.461A6.265,6.265,0,0,1,5.6.07a6.275,6.275,0,0,1,5.011,1.4,6.354,6.354,0,0,1,2.313,4.06,7.208,7.208,0,0,1-.484,3.691A21.794,21.794,0,0,1,10.061,13.7a39.066,39.066,0,0,1-2.97,3.882,3.526,3.526,0,0,1-.448.375ZM6.5,9.774A3.274,3.274,0,1,0,3.235,6.506,3.278,3.278,0,0,0,6.5,9.774"
+          transform="translate(0 -0.001)"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="phoneIcon" viewBox="0 0 17.926 17.95">
+        <path
+          id="Path_1037"
+          data-name="Path 1037"
+          d="M3.786,0A2.328,2.328,0,0,1,4.7.42c.04.034.082.066.119.1.81.809,1.623,1.615,2.428,2.43a1.685,1.685,0,0,1,.271,2.118,1.49,1.49,0,0,1-.781.645,1.77,1.77,0,0,0-1.1.979,1.479,1.479,0,0,0-.072.99,5.935,5.935,0,0,0,1.367,2.393,8.1,8.1,0,0,0,2.523,2,2.266,2.266,0,0,0,1.358.308,1.65,1.65,0,0,0,1.3-.919,3.532,3.532,0,0,1,.424-.756,1.658,1.658,0,0,1,2.29-.162,2.952,2.952,0,0,1,.219.2c.781.78,1.551,1.572,2.345,2.339a1.813,1.813,0,0,1-.009,2.6c-.512.513-1.03,1.019-1.535,1.538a2.447,2.447,0,0,1-1.728.726,6.543,6.543,0,0,1-2.652-.539,13.83,13.83,0,0,1-2.538-1.325,24.479,24.479,0,0,1-5.962-5.52A16.426,16.426,0,0,1,.582,6.536,8.367,8.367,0,0,1,.056,4.6C.035,4.448.019,4.292,0,4.137v-.28c.012-.08.028-.159.035-.239A2.39,2.39,0,0,1,.729,2.075C1.158,1.654,1.588,1.233,2,.8A2.368,2.368,0,0,1,3.26,0Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="infoIcon" viewBox="0 0 23.018 23.052">
+        <path
+          id="Path_3468"
+          data-name="Path 3468"
+          d="M12.188,0a7.962,7.962,0,0,0,.87.1,11.583,11.583,0,0,1,9.863,9.879,7.949,7.949,0,0,0,.1.871V12.2a7.974,7.974,0,0,0-.1.871,11.583,11.583,0,0,1-9.863,9.879,7.92,7.92,0,0,0-.87.1c-.447-.018-.9.025-1.348,0a11.6,11.6,0,0,1-10.831-12A11.61,11.61,0,0,1,10.84,0Zm-.865,5.773a1.444,1.444,0,0,0,.3,2.868,1.444,1.444,0,1,0-.3-2.868m1.629,10.07-.031-5.258a.721.721,0,0,0-.621-.5,21.177,21.177,0,0,0-2.968,0,.722.722,0,0,0-.56,1.15.923.923,0,0,0,.427.292h.876v4.321H9.2c-.217,0-.516.358-.551.573a.718.718,0,0,0,.729.869c1.443.108,3.056-.059,4.51-.033a.728.728,0,0,0,.186-1.295,1.768,1.768,0,0,0-.245-.114Z"
+          transform="translate(0.001)"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="fileIcon" viewBox="0 0 16.142 21.188">
+        <path
+          id="Path_3469"
+          data-name="Path 3469"
+          d="M9.686,0,9.7,4.976a1.562,1.562,0,0,0,1.21,1.232h5.235V19.182a2.374,2.374,0,0,1-2.091,2.006H2.092A2.312,2.312,0,0,1,0,19.059L0,2.091A2.313,2.313,0,0,1,1.428.165L1.988,0ZM3.26,8.286a.626.626,0,0,0,.072,1.233h9.231a.626.626,0,0,0,0-1.244Zm0,3.311a.626.626,0,0,0,.072,1.233h9.231a.626.626,0,0,0,0-1.244Zm0,3.311a.627.627,0,0,0,.035,1.229c.989-.089,2.22.13,3.18,0a.622.622,0,0,0,0-1.234c-.967-.132-2.218.083-3.215.006"
+          fill="currentColor"
+        />
+        <path
+          id="Path_3470"
+          data-name="Path 3470"
+          d="M202.568,9.916h-4.78a.241.241,0,0,1-.145-.145V5.24a1.454,1.454,0,0,1,.5.31c1.185,1,2.527,2.333,3.642,3.435a3.481,3.481,0,0,1,.786.932"
+          transform="translate(-186.716 -4.95)"
+          fill="currentColor"
+        />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>

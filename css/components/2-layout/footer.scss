@@ -1,0 +1,215 @@
+.footer {
+  padding: 140px 0 130px;
+  color: $white;
+  background-color: #091731;
+  &Top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 130px;
+    &__links {
+      display: flex;
+      a {
+        margin-right: 50px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+  &__inner {
+    &-row {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+  &Main {
+    width: calc(30% - 20px);
+    max-width: 272px;
+    &__info {
+      margin-bottom: 60px;
+      p {
+        b {
+          font-weight: 600;
+        }
+        a {
+          color: $white;
+          &:hover {
+            color: $primary;
+          }
+          &:last-of-type {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+    &__links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin: 0 -7px;
+      a {
+        margin: 7px;
+      }
+    }
+  }
+  &Links {
+    width: calc(70% - 20px);
+    max-width: 845px;
+    display: flex;
+    justify-content: space-between;
+    &__col {
+      width: calc(50% - 15px);
+      max-width: 393px;
+    }
+  }
+  &Item {
+    margin-bottom: 50px;
+    &:last-child {
+      margin: 0;
+    }
+    &__title {
+      margin-bottom: 30px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid $white;
+      h6 {
+        font-weight: 700;
+      }
+    }
+    &__list {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin: 0 -7px;
+      a {
+        margin: 7px;
+      }
+    }
+  }
+}
+// 1460px
+@mixin footer-xxxxlg-xxxxxlg {
+  .footer {
+    padding: 110px 0 115px;
+    &Top {
+      margin-bottom: 110px;
+      &__links {
+        a {
+          margin-right: 30px;
+        }
+      }
+    }
+  }
+}
+// 1180px
+@mixin footer-xlg-xxlg {
+  .footer {
+    padding: 90px 0 110px;
+    &Top {
+      margin-bottom: 95px;
+      &__links {
+        a {
+          margin-right: 18px;
+        }
+      }
+    }
+    &Item {
+      &__title {
+        margin-bottom: 18px;
+      }
+      h6 {
+        font-size: 16px;
+        line-height: 20px;
+      }
+    }
+    &Main {
+      &__info {
+        margin-bottom: 45px;
+      }
+    }
+  }
+}
+// 930px
+@mixin footer-md-lg {
+  .footer {
+    padding: 70px 0 88px;
+    &__inner {
+      &-row {
+        flex-direction: column;
+      }
+    }
+    &Top {
+      margin-bottom: 60px;
+    }
+    &Main {
+      width: 100%;
+      max-width: unset;
+      margin-bottom: 80px;
+      &__links {
+        flex-direction: row;
+      }
+    }
+    &Links {
+      width: 100%;
+      max-width: unset;
+    }
+    .button {
+      &.uniq {
+        padding: 5px 10px;
+      }
+    }
+  }
+}
+// 650px
+@mixin footer-sm-md-extra {
+  .footer {
+    padding: 52px 0 88px;
+    &Top {
+      margin-bottom: 35px;
+      flex-direction: column;
+      align-items: flex-start;
+      &__logo {
+        order: 2;
+      }
+      &__links {
+        width: 100%;
+        justify-content: flex-end;
+        margin-bottom: 70px;
+      }
+    }
+    &Main {
+      margin-bottom: 70px;
+      &__info {
+        margin-bottom: 28px;
+      }
+    }
+    &Links {
+      flex-direction: column;
+      &__col {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 65px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+    &Item {
+      margin-bottom: 65px;
+      &__list {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+  }
+}
+// 540px
+@mixin footer-xsm-sm {
+  .footer {
+    &Main {
+      &__links {
+        justify-content: space-between;
+      }
+    }
+  }
+}

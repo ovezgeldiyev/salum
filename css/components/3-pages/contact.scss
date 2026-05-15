@@ -1,0 +1,260 @@
+.contact {
+  padding: 108px 0 125px;
+  &__inner {
+    &-foot {
+      padding-top: 96px;
+      display: flex;
+      justify-content: center;
+    }
+  }
+  &Content {
+    margin-bottom: 140px;
+    &:last-child {
+      margin: 0;
+    }
+    &__title {
+      padding-bottom: 27px;
+      margin-bottom: 48px;
+      border-bottom: 1px solid #cccccc;
+    }
+    &__row {
+      display: flex;
+      justify-content: space-between;
+    }
+    &__col {
+      width: calc(33.3% - 15px);
+      max-width: 407px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #edf2f5;
+      padding: 60px 50px;
+      &:nth-child(2) {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 10px;
+      }
+    }
+    &__logo {
+      width: 55%;
+      max-width: 205px;
+      display: flex;
+      margin: 140px 0 200px;
+      img {
+        width: 100%;
+      }
+    }
+    .appoint {
+      &__content {
+        width: 100%;
+      }
+      &__address {
+        margin-bottom: 40px;
+      }
+      &__contact {
+        p {
+          a {
+            font-size: 194%;
+          }
+        }
+      }
+    }
+    .schedule {
+      padding: 0;
+      background: unset;
+    }
+  }
+  &Map {
+    width: calc(33.3% - 11px);
+    max-width: 407px;
+    border-radius: 10px;
+    overflow: hidden;
+    &__inner {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      padding-bottom: 132%;
+      img,
+      iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+      iframe {
+        z-index: 2;
+      }
+    }
+  }
+  &Banner {
+    width: calc(66.6% - 11px);
+    max-width: 853px;
+    border-radius: 10px;
+    overflow: hidden;
+    &__inner {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      padding-bottom: 63%;
+      img,
+      iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+      iframe {
+        z-index: 2;
+      }
+    }
+  }
+}
+// 1380px
+@mixin contact-xxxlg-xxxxlg {
+  .contact {
+    padding: 90px 0;
+    &Content {
+      margin-bottom: 100px;
+    }
+  }
+}
+// 1180px
+@mixin contact-xlg-xxlg {
+  .contact {
+    padding: 70px 0;
+    &__inner {
+      &-foot {
+        padding-top: 70px;
+      }
+    }
+    &Content {
+      margin-bottom: 70px;
+      &__title {
+        margin-bottom: 40px;
+      }
+      &__logo {
+        margin: 140px 0 100px;
+      }
+      &__col {
+        padding: 40px 30px;
+        width: calc(33.3% - 12px);
+        &:nth-child(2) {
+          padding: 40px 10px;
+        }
+      }
+      .appoint {
+        &__title {
+          margin-bottom: 40px;
+        }
+      }
+      .schedule {
+        &__title {
+          margin-bottom: 40px;
+        }
+        &__item {
+          margin-bottom: 20px;
+        }
+      }
+    }
+    &Map {
+      width: calc(33.3% - 9px);
+    }
+    &Banner {
+      width: calc(66.6% - 9px);
+    }
+  }
+}
+// 930px
+@mixin contact-md-lg {
+  .contact {
+    &Content {
+      &__title {
+        padding-bottom: 20px;
+        margin-bottom: 30px;
+      }
+      &__row {
+        flex-wrap: wrap;
+      }
+      &__col {
+        width: calc(50% - 15px);
+        &:nth-child(2) {
+          display: none;
+        }
+      }
+    }
+    &Map {
+      width: calc(50% - 15px);
+      &__inner {
+        padding-bottom: 120%;
+      }
+    }
+    &Banner {
+      width: calc(50% - 15px);
+      &__inner {
+        padding-bottom: 120%;
+      }
+    }
+  }
+}
+// 650px
+@mixin contact-sm-md-extra {
+  .contact {
+    &Content {
+      margin-bottom: 50px;
+      &__title {
+        padding-bottom: 15px;
+        margin-bottom: 24px;
+      }
+      &__row {
+        flex-direction: column;
+      }
+      &__col {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 30px;
+        min-height: 448px;
+        &:last-child {
+          margin: 0;
+        }
+        &:nth-child(2) {
+          display: flex;
+        }
+      }
+      &__logo {
+        margin: 140px 0;
+      }
+      .appoint {
+        &__address {
+          margin-bottom: 80px;
+        }
+      }
+    }
+    &Map {
+      width: 100%;
+      max-width: unset;
+      margin-bottom: 30px;
+      &__inner {
+        padding-bottom: 110%;
+      }
+    }
+    &Banner {
+      width: 100%;
+      max-width: unset;
+      &__inner {
+        padding-bottom: 110%;
+      }
+    }
+  }
+}
+// 540px
+@mixin contact-xsm-sm {
+  .contact {
+    padding: 50px 0 60px;
+    &__inner {
+      &-foot {
+        padding-top: 50px;
+      }
+    }
+  }
+}
